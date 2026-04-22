@@ -1,0 +1,15 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - heading "Bem-vindo à Jamille" [level=1] [ref=e5]
+      - img "Jamille" [ref=e6]
+    - generic [ref=e7]:
+      - textbox "Digite seu usuário" [ref=e8]
+      - textbox "Digite sua senha" [ref=e9]
+    - button "Entrar" [ref=e11]
+    - generic [ref=e12]:
+      - img [ref=e13]
+      - checkbox
+      - img [ref=e17] [cursor=pointer]
+    - region "Notifications Alt+T"
+  - alert [ref=e19]

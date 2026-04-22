@@ -1,0 +1,7 @@
+export { Terminal } from "./Terminal"
+export { TerminalOutput } from "./TerminalOutput"
+export { TerminalInput } from "./TerminalInput"
+export { LanguageSelector, type Language } from "./LanguageSelector"
+export { ThemeSelector, type Theme, THEMES, type ThemeConfig } from "./ThemeSelector"
+export { FontSizeSelector, type FontSize } from "./FontSizeSelector"
+export { HistoryDialog } from "./HistoryDialog"
